@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 Un correo para ti 💖</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Screen 1: Intro -->
+  <div class="screen active" id="screen1">
+    <h2>Hola, te llegó un correo</h2>
+    <img src="assets/conejo.jpg" alt="Correo" class="main-img" onclick="nextScreen(2)">
+  </div>
+
+  <!-- Screen 2: A letter for you -->
+  <div class="screen" id="screen2">
+    <h2>Una cartita para ti</h2>
+    <img src="assets/carta.jpg" alt="Carta" class="main-img" onclick="nextScreen(3)">
+  </div>
+
+  <!-- Screen 3: Open it! -->
+  <div class="screen" id="screen3">
+    <h2>¡Ábrelo!</h2>
+    <img src="assets/abrir.jpg" alt="Sobre" class="main-img" onclick="nextScreen(4)">
+  </div>
+
+  <!-- Screen 4: What does it say? -->
+  <div class="screen" id="screen4">
+    <h2>¿Qué dirá?</h2>
+    <img src="assets/leer.jpg" alt="Carta lista" class="main-img" onclick="nextScreen(5)">
+  </div>
+
+  <!-- Screen 5: The letter -->
+  <div class="screen" id="screen5">
+    <div class="card">
+      <h3>Lu,</h3>
+      <p>Llevo días con tantas cosas atoradas en el pecho que ya no sabía cómo
+        explicarlas con palabras normales, así que decidí escribirte esto, porque
+        cuando se trata de ti siempre termino sintiendo demasiado.</p>
+      <p>No sé cómo explicarte todo lo que significas para mí sin que suene pequeño.
+        Porque honestamente te convertiste en mi lugar favorito, en la persona que
+        más amo, en quien imagino cuando pienso en mi futuro, incluso en los días
+        donde todo parece derrumbarse.</p>
+      <p>Y aunque esta semana nos haya golpeado tan fuerte, aunque haya habido dolor,
+        miedo, enojo y tantas cosas mal dichas o mal entendidas, hay algo que nunca
+        cambió dentro de mí: sigo enamorada de ti de la misma manera.</p>
+      <p>Te amo muchísimo, Lu. Más de lo que a veces sé expresar bien. Y creo que
+        por eso todo esto también me destruyó tanto por dentro. Porque nunca quise
+        hacerte daño, nunca quise que sintieras que estabas sola, ni que lo que
+        sentías no importaba. Si en algún momento te hice sentir así, perdóname
+        de verdad.</p>
+      <p>A veces pienso en todo lo que hemos vivido y me cuesta imaginar que algo
+        tan fuerte pueda terminar por cosas externas, por miedo o por momentos tan
+        dolorosos como este. Porque cuando te miro, incluso después de todo, yo
+        todavía veo a la persona con la que quiero seguir construyendo recuerdos,
+        riéndome, peleándome por tonterías, abrazándome después de un mal día y
+        compartiendo la vida.</p>
+      <p>Y sí, quizás tengamos que aprender muchas cosas todavía. Tal vez tengamos
+        que bajar la intensidad, cuidarnos más y encontrar maneras más sanas de
+        atravesar las crisis sin rompernos tanto. Pero eso no cambia lo que siento
+        por ti.</p>
+      <p>Porque para mí tú no eres algo pasajero.</p>
+      <p>Eres el amor de mi vida, Lu. Y sé que suena enorme decirlo, pero es
+        exactamente lo que siento. Nadie hace todo esto, nadie piensa tanto, llora
+        tanto, extraña tanto ni sigue eligiendo a alguien incluso en medio del caos
+        si no ama de verdad.</p>
+      <p>Yo te sigo eligiendo a ti.</p>
+      <p>Y más allá de todo el miedo que tengo ahora, de la incertidumbre y de lo
+        mucho que me duele sentirte lejos, todavía hay una parte de mí que cree
+        profundamente en nosotras.</p>
+      <p>Te amo. Y probablemente siga haciéndolo en esta y otras vidas. 💌</p>
+    </div>
+    <div style="text-align: center;">
+      <button class="return-btn" onclick="nextScreen(1)">⬅️ Regresar</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
